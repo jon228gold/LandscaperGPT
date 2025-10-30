@@ -1,0 +1,26 @@
+# LandscaperGPT 🌱🤖
+
+**The open-source AI toolkit for modern landscaping**
+
+> **10,000+ labeled landscape images** for training segmentation models (lawns, patios, plants, irrigation, debris).  
+> Includes **YOLOv8 training scripts**, **RAG prompt templates**, and **proposal automation**.
+
+---
+
+## 🔥 Features
+- `dataset/` – 10k+ images with COCO + YOLO annotations
+- `train/` – Train YOLOv8 to detect irrigation leaks, dead grass, overgrowth
+- `proposals/` – LangChain + GPT-4o pipeline to generate client quotes from photos
+- `edge/` – Raspberry Pi deployment for real-time site monitoring
+
+---
+
+## 🚀 Quick Start
+
+```bash
+# Clone & explore
+git clone https://github.com/YOUR-USERNAME/LandscaperGPT.git
+cd LandscaperGPT
+
+# Train leak detection model
+yolo task=detect mode=train model=yolov8s.pt data=dataset/config.yaml epochs=50
